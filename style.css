@@ -1,0 +1,64 @@
+ <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eaeaea;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Main container */
+        .container {
+            width: 60%;
+            margin: 40px auto;
+            text-align: center;
+        }
+
+        /* Header section */
+        header {
+            background-color: #2c3e50;
+            color: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        /* Personal info section */
+        .info {
+            background-color: #dff9fb;
+            color: #130f40;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+
+        /* About section */
+        .about {
+            background-color: #f6e58d;
+            color: #2d3436;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+
+        /* Skills section */
+        .skills {
+            background-color: #c7ecee;
+            color: #1e272e;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        li {
+            background-color: #ffffff;
+            margin: 6px auto;
+            padding: 8px;
+            width: 200px;
+            border-radius: 5px;
+            color: #2c3e50;
+        }
+    </style>
